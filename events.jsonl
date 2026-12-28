@@ -1,0 +1,7 @@
+{"user": "alice", "country": "RO", "ts": "2026-12-27T10:00:00Z"}
+{"user": "alice", "country": "RO", "ts": "2026-12-27T10:04:00Z"}
+{"user": "alice", "country": "DE", "ts": "2026-12-27T10:06:00Z"}
+{"user": "bob", "country": "US", "ts": "2026-12-27T10:01:00Z"}
+{"user": "bob", "country": "GB", "ts": "2026-12-27T10:30:00Z"}
+{"user": "carol", "country": "FR"}
+not-json-at-all
